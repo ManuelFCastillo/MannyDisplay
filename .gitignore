@@ -1,0 +1,15 @@
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local / secrets (Android)
+**/local.properties
